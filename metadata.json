@@ -1,0 +1,6 @@
+{
+  "name": "Telemetry Chaos Explorer",
+  "description": "An interactive mission control dashboard to explore, search, and validate 100 chaotic satellite telemetry packets during cascade failure simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
